@@ -7,6 +7,7 @@ The tool uses `CrmSvcUtil.exe` included in the [Microsoft.CrmSdk.CoreTools](http
 
 ## Configuration Options
 The configuration options are exposed on the tool's left panel. This is an example as of version 1.2020.12.1:
+![Albanian Early Bound Options](/albanian-xrm/Early-Bound/wiki/images/AlbanianEarlyBound%20Options.png?v1.2020.12.1)
 
 ### General
 These configurations are global for the tool.
