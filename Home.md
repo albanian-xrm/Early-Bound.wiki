@@ -52,11 +52,11 @@ There are three states for the tree nodes:
 * Partial (Black box) - This node will be part of the generated code but has sub nodes that will not be part of the generated code
 
 The image below is an example selection as of version v1.2020.12.1:
-![Albanian Early Bound Options](/albanian-xrm/Early-Bound/wiki/images/AlbanianEarlyBound%20Entities.png?v1.2020.12.1)
+![Albanian Early Bound Entities](/albanian-xrm/Early-Bound/wiki/images/AlbanianEarlyBound%20Entities.png?v1.2020.12.1)
 
 Every time a model is generated with the *Generate* command a file with the `{output}.albxrm` extension is created which contains the configuration of the desired output in a version control friendly format.
 
 Right clicking on the tree there are helper commands as below:
-![Albanian Early Bound Options](/albanian-xrm/Early-Bound/wiki/images/AlbanianEarlyBound%20Commands.png?v1.2020.12.1)
+![Albanian Early Bound Commands](/albanian-xrm/Early-Bound/wiki/images/AlbanianEarlyBound%20Commands.png?v1.2020.12.1)
 
 Where the select generated selects the tree nodes as per last model generation, this way you can do incremental changes to you model with ease.
