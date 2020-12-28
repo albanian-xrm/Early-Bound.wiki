@@ -1,5 +1,5 @@
 # Introduction
-Albanian Early Bound is a plugin for [XrmToolBox](http://www.xrmtoolbox.com) that generates Early-Bound Entities using a simple GUI to configure the desired output.
+Albanian Early Bound is a tool for [XrmToolBox](http://www.xrmtoolbox.com) that generates Early-Bound Entities using a simple GUI to configure the desired output.
 
 The tool uses `CrmSvcUtil.exe` included in the [Microsoft.CrmSdk.CoreTools](https://www.nuget.org/packages/Microsoft.CrmSdk.CoreTools) NuGet package. 
 
