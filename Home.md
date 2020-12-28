@@ -3,7 +3,7 @@ Albanian Early Bound is a tool for [XrmToolBox](http://www.xrmtoolbox.com) that 
 
 The tool uses `CrmSvcUtil.exe` included in the [Microsoft.CrmSdk.CoreTools](https://www.nuget.org/packages/Microsoft.CrmSdk.CoreTools) NuGet package. 
 
-**Attention!** `CrmSvcUtil.exe` is not included in this tool, you must first download it from NuGet (or any NuGet compatible source, even local folders if you don't have internet connectivity). To download the latest version of `CrmSvcUtil.exe` you can use the *GetCoreTools* Command.
+**Attention!** `CrmSvcUtil.exe` is not included in this tool, you must first download it from NuGet (or any NuGet compatible source, even local folders if you don't have internet connectivity). To download the latest version of `CrmSvcUtil.exe` you can use the *GetCoreTools* command.
 
 ## Configuration Options
 The configuration options are exposed on the tool's left panel. This is an example as of version 1.2020.12.1:
@@ -41,3 +41,22 @@ This section shows the version of the dependencies
 |CoreTools|The Assembly version of CrmSvcUtil.exe|
 |Recycable Memory Stream|The Assembly version of Microsoft.IO.RecyclableMemoryStream|
 |This Plugin|The current version of the tool|
+
+## Entities, Attributes and Relationships
+One of the best features of Albanian Early Bound is the possibility to generate only the attributes or the relationships that you use in your code so that the Assembly size remains the smallest possible.
+when you use the *Get Metadata* command you get the list of all the entities on you organization.
+
+There are three states for the tree nodes: 
+* Unchecked - This node (Entity, attribute or relationship) will not be part of the generated code
+* Checked - This node (and all its sub nodes) will be part of the generated code
+* Partial (Black box) - This node will be part of the generated code but has sub nodes that will not be part of the generated code
+
+The image below is an example selection as of version v1.2020.12.1:
+![Albanian Early Bound Options](/albanian-xrm/Early-Bound/wiki/images/AlbanianEarlyBound%20Entities.png?v1.2020.12.1)
+
+Every time a model is generated with the *Generate* command a file with the `{output}.albxrm` extension is created which contains the configuration of the desired output in a version control friendly format.
+
+Right clicking on the tree there are helper commands as below:
+![Albanian Early Bound Options](/albanian-xrm/Early-Bound/wiki/images/AlbanianEarlyBound%20Commands.png?v1.2020.12.1)
+
+Where the select generated selects the tree nodes as per last model generation, this way you can do incremental changes to you model with ease.
