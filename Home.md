@@ -60,3 +60,6 @@ Right clicking on the tree there are helper commands as follows:
 ![Albanian Early Bound Commands](/albanian-xrm/Early-Bound/wiki/images/AlbanianEarlyBound%20Commands.png?v1.2020.12.1)
 
 Where the select generated selects the tree nodes as per last model generation, this way you can do incremental changes to you model with ease.
+
+### Hidden feature 
+After you generate a model you can right click the Output Window and copy the command line used to generate it. (implemented in version v1.2021.1.1)
