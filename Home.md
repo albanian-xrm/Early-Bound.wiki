@@ -16,6 +16,7 @@ These configurations are global for the tool.
 |Coupled Relationships|Choosing one relationship also chooses the coupled relationship|
 |Cache Metadata|Use the cached metadata during the code generation|
 |NuGet Feed|The path of the NuGet feed to use for [Microsoft.CrmSdk.CoreTools](https://www.nuget.org/packages/Microsoft.CrmSdk.CoreTools)|
+|Specific Version|Specific version of Microsoft.CrmSdk.CoreTools|
  
 ### Organization Options
 The organization options are saved per connection, this way you can have different configurations (ex. Different namespace) for different organizations.
@@ -27,8 +28,10 @@ The organization options are saved per connection, this way you can have differe
 |Output|Output path of the generated file|
 |Language|The output language CSharp or VB|
 |Remove PropertyChanged|If you don't want to use the ServiceContext, then the INotifyPropertyChanging and INotifyPropertyChange Events are only unnecessary overhead|
+|Remove ProxyTypesAssembly|Remove ProxyTypesAssemblyAttribute from generated code|
 |Remove Prefix|Remove Publisher prefix from Entities, Attributes and OptionSets|
 |Xml Documentation|Generate Xml documentation from metadata description|
+|Xml Workaroud|Apply a workaround to fix xml documentation escaping|
 |Attribute Constants|Generate attributes as Constants in the class `Fields`|
 |Generate Enums|Generate OptionSet enums|
 |Generate TwoOptions|Generate Enumerations or Constants for TwoOptions attributes|
